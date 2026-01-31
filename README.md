@@ -213,7 +213,7 @@ npm test -- --watch
 - **David Moreto** - [GitHub](https://github.com/Davidika99me)
 - **Julio Rodrigues** - [GitHub](https://github.com/JulioRodrigues12)
 - **Pâmela Èvelim** - [GitHub](https://github.com/pamelaevelim)
-- **Ana Júlia** - [GitHub](https://github.com/#)
+- **Ana Júlia** - [GitHub](https://github.com/mounzinha)
 
 ## 📞 Suporte
 
